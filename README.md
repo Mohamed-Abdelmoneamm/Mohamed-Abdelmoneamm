@@ -49,6 +49,7 @@ REST APIs · Server-side rendering (SSR) · Technical SEO · Responsive design �
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" width="48" height="48" alt="Git" title="Git">&hairsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Github-Dark.svg" width="48" height="48" alt="GitHub" title="GitHub">&hairsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg" width="48" height="48" alt="Vite" title="Vite">&hairsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Npm-Dark.svg" width="48" height="48" alt="npm" title="npm">&hairsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/VSCode-Dark.svg" width="48" height="48" alt="VS Code" title="VS Code">&hairsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Postman.svg" width="48" height="48" alt="Postman" title="Postman">&hairsp;
   <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/antigravity-dark.svg" width="48" height="48" alt="Antigravity" title="Antigravity">&hairsp;
