@@ -1,10 +1,10 @@
 # Mohamed Abdelmoneam
 
-**Frontend Developer · Vue.js, Nuxt & TypeScript**
+**Vue.js Developer at TechLab · Nuxt & TypeScript**
 
-I’m a frontend developer at **TechLab**. I build web applications in Arabic and English, mostly with Vue 3 and Nuxt.
+I build both sides of the hotel booking experience. Guests use the screens I’ve built to choose dates in the Hijri or Gregorian calendar, compare room offers and select meals. Hotel staff use my work to check availability by night, track payments and send booking vouchers and receipts.
 
-I’ve built timed exams and progress tracking for students, dashboards for managing invoices and payments, and real-time notifications with WebSockets. One detail I care about is making forms feel natural on a phone, whether you read from right to left or left to right.
+I care about what happens when a save fails. On a construction planning form, a validation error could cost someone an entire floor’s worth of edits. I fixed the form so it kept the draft and added a regression test to protect that behavior.
 
 ## Skills
 
@@ -19,7 +19,7 @@ I’ve built timed exams and progress tracking for students, dashboards for mana
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg" width="40" height="40" alt="Vite" title="Vite">
 </p>
 
-I use the Vue Composition API, Vue Router and TypeScript to build reusable components. With Nuxt 3 and 4, I work on server-side rendering, caching, image optimization and SEO. I also use React and Vite.
+I build reusable components and composables with Vue 3 and TypeScript, and use Vue Router for navigation. With Nuxt 3 and 4, I work on server-side rendering, caching, image optimization and SEO. I also use React and Vite.
 
 ### Data, state & validation
 
@@ -54,7 +54,7 @@ I use **Axios** for REST requests, **TanStack Query** to cache and refresh serve
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Figma-Dark.svg" width="40" height="40" alt="Figma" title="Figma">
 </p>
 
-I turn Figma designs into responsive layouts with HTML, CSS, SCSS, Tailwind CSS and Bootstrap. I use Vue I18n for bilingual interfaces and pay attention to keyboard navigation.
+I turn Figma designs into responsive layouts with HTML, CSS, SCSS, Tailwind CSS and Bootstrap. I use Vue I18n for Arabic and English, with right-to-left layouts and keyboard navigation.
 
 ### Tools
 
@@ -71,7 +71,7 @@ Git · GitHub · VS Code · Antigravity · ESLint · Prettier
 
 ## Experience & education
 
-- **TechLab** · Frontend Developer, current role. I work with designers and backend engineers on reusable components, API integration and performance.
+- **TechLab** · Frontend Developer. Alongside my booking work, I’ve built tools for HR teams to renew contracts and review requests, and for educators to configure exams and track student progress.
 - **X Coders** · Frontend Developer Intern, April–October 2025. I built responsive pages and reusable Vue components.
 - **Misr Higher Institute for Commerce & Computers** · Studying Information and Communication Technology since 2024.
 - **WE School for Applied Technology** · Diploma of Applied Technology, 2024.
