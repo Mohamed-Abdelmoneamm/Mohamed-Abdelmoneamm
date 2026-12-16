@@ -4,19 +4,6 @@
 
 I build ERP dashboards, SaaS interfaces and public websites with Vue 3 and Nuxt. My work includes accessible forms, right-to-left layouts and server-rendered pages.
 
-## Vue projects
-
-| Project | What to explore |
-| --- | --- |
-| [Vue Dashboard](https://github.com/Mohamed-Abdelmoneamm/Vue-Dashboard) | Compare product performance across regions in Chart.js and switch between light and dark themes. |
-| [Vue Ecommerce](https://github.com/Mohamed-Abdelmoneamm/Vue-Ecommerce) | Browse products by category and see how a Pinia cart keeps quantities after a reload. |
-| [Recipe App](https://github.com/Mohamed-Abdelmoneamm/Recipe-App) | Follow a recipe from a Nuxt 4 listing to step-by-step instructions using DummyJSON. |
-| [Vera Lounge](https://github.com/Mohamed-Abdelmoneamm/Vera-Lounge) | Search a restaurant menu, filter dishes and save a basket. |
-
-**Learning Vue 3?** [Run the course dashboard](https://github.com/Mohamed-Abdelmoneamm/developer-toolkit#run-the-vue-dashboard) and trace a bookmark button from a TypeScript component to a Pinia store.
-
-[Browse all my Vue projects](https://github.com/search?q=user%3AMohamed-Abdelmoneamm+topic%3Avue3&type=repositories)
-
 ## Tech Stack
 
 ### Frontend
