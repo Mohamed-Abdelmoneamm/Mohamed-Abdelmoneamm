@@ -55,4 +55,4 @@ REST APIs · Server-side rendering (SSR) · Technical SEO · Responsive design �
 
 ## Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-abdelmoneam-mohamed-72a334309) · [GitHub](https://github.com/Mohamed-Abdelmoneamm)
+[LinkedIn](https://www.linkedin.com/in/mohamed-abdelmoneam-mohamed-72a334309)
